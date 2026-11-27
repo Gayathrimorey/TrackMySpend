@@ -19,7 +19,7 @@ import com.Gayathri.SpendSence.model.Expense;
 import com.Gayathri.SpendSence.service.ExpenseService;
 
 //http://localhost:3333/expense/crExp
-@CrossOrigin(*)
+@CrossOrigin(origins = "*")
 @RestController // for mapping
 @RequestMapping("/expense")
 public class ExpenseController {
