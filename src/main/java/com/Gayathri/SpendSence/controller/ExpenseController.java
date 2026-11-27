@@ -33,7 +33,7 @@ public class ExpenseController {
 			
 	}
 
-	@GetMapping("getExpenses")
+	@GetMapping("/getExpenses")
 	List<Expense> getAllExpenses() {
 		return expenseService.getAllExpenses();
 	}
